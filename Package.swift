@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", from: "13.0.0"),
-        .package(url: "https://github.com/vervegroup/hybid-ios-spm-sdk.git", exact: "3.10.0")
+        .package(url: "https://github.com/vervegroup/hybid-ios-spm-sdk.git", exact: "3.10.1")
     ],
     targets: [
         .target(
@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationVerveAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/verve-adapter/AppLovinMediationVerveAdapter-3.10.0.0.zip",
-            checksum: "821a8edf54fbb0b3e328dd470b58fdb24146c15500de0a48f0e09561cc412031"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/verve-adapter/AppLovinMediationVerveAdapter-3.10.1.0.zip",
+            checksum: "901d6c4ffff437a32f5cf2bb7f1511ec4e4f7c9c5a17ce6c8d732af99e59b84a"
         )
     ]
 )
